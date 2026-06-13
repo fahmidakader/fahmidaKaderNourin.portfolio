@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fahmida Kader Nourin</title>
+<meta name="description" content="Fahmida Kader Nourin — Finance analyst, community leader and finance educator based in Chittagong, Bangladesh.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap" rel="stylesheet">
+
+<!--
+  ============================================================
+  HOW TO EDIT THIS SITE
+  ------------------------------------------------------------
+  1. Almost everything is plain text inside this file — open it
+     in any text editor and change the words between the tags.
+  2. A few details (your LinkedIn URL, your jewelry business
+     name, and links to specific posts) are kept in ONE place:
+     the CONFIG object near the bottom of this file, inside
+     the <script> tag. Search for "EDIT YOUR DETAILS HERE".
+     Change them there and they'll update everywhere on the page.
+  3. Colors, fonts and spacing live in the :root block below,
+     if you ever want to tweak the look.
+  ============================================================
+-->
+
+<style>
+  :root {
+    /* Color palette — ledger paper, ink, teal, brass, brick */
+    --paper:      #EEF0E9;
+    --paper-alt:  #E4E7DE;
+    --ink:        #1E2A28;
+    --ink-soft:   #51625E;
+    --teal:       #2F5D50;
+    --teal-deep:  #20413A;
+    --gold:       #C19A49;
+    --gold-deep:  #7D5E1B;
+    --brick:      #A8462F;
+    --line:       #C9CFC4;
+
+    /* Type */
+    --font-display: 'Newsreader', serif;
+    --font-body:    'IBM Plex Sans', sans-serif;
+    --font-mono:    'IBM Plex Mono', monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--teal); text-decoration: none; border-bottom: 1px solid transparent; }
+  a:hover { border-bottom-color: currentColor; }
+  a:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.15; margin: 0; }
+
+  p { margin: 0 0 1rem; }
+  p:last-child { margin-bottom: 0; }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  /* ---------- Top nav ---------- */
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(238, 240, 233, 0.88);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+    padding: 0.9rem 1.5rem;
+    display: flex;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .nav a { color: var(--ink-soft); border-bottom: none; }
+  .nav a:hover, .nav a:focus-visible { color: var(--teal); }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    min-height: 88vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4rem 0;
+  }
+  .eyebrow {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold-deep);
+    margin-bottom: 1.25rem;
+  }
+  .hero h1 {
+    font-size: clamp(2.5rem, 9vw, 5rem);
+    letter-spacing: -0.01em;
+  }
+  .hero .tagline {
+    margin-top: 1rem;
+    font-size: clamp(1.1rem, 3.2vw, 1.5rem);
+    font-family: var(--font-display);
+    font-style: italic;
+    color: var(--ink-soft);
+  }
+  .hero .tagline .divider { color: var(--gold-deep); font-style: normal; margin: 0 0.35em; }
+  .hero .location {
+    margin-top: 1.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+
+  .sparkline { width: 100%; height: auto; margin-top: clamp(2.5rem, 8vw, 5rem); display: block; }
+  .sparkline path {
+    fill: none;
+    stroke: var(--teal);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 900;
+    stroke-dashoffset: 900;
+    animation: draw 2.4s ease-out 0.3s forwards;
+  }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+
+  /* ---------- Sections ---------- */
+  .section {
+    position: relative;
+    overflow: hidden;
+    border-top: 1px solid var(--line);
+    padding: clamp(3.5rem, 10vw, 6rem) 0;
+  }
+  .section-number {
+    position: absolute;
+    top: -0.5em;
+    right: 1rem;
+    font-family: var(--font-display);
+    font-weight: 300;
+    font-size: clamp(6rem, 22vw, 13rem);
+    color: var(--ink);
+    opacity: 0.045;
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
+  }
+  .section-inner { position: relative; z-index: 1; }
+
+  .section h2 {
+    font-size: clamp(1.75rem, 5.5vw, 2.5rem);
+    margin-bottom: 1.25rem;
+  }
+
+  .lede { font-size: 1.05rem; max-width: 60ch; }
+  .lede + .lede { margin-top: 1rem; }
+
+  /* ---------- Timeline (Track Record) ---------- */
+  .timeline {
+    position: relative;
+    margin-left: 0.5rem;
+    padding-left: 1.75rem;
+    border-left: 1px solid var(--line);
+  }
+  .timeline-item { position: relative; padding-bottom: 2.5rem; }
+  .timeline-item:last-child { padding-bottom: 0; }
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -1.95rem;
+    top: 0.35rem;
+    width: 0.6rem;
+    height: 0.6rem;
+    border-radius: 50%;
+    background: var(--teal);
+    border: 2px solid var(--paper);
+  }
+  .timeline-item--current::before { background: var(--gold); }
+  .timeline-year {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold-deep);
+    margin-bottom: 0.35rem;
+  }
+  .timeline-content h3 { font-size: clamp(1.05rem, 3vw, 1.3rem); margin-bottom: 0.35rem; }
+  .timeline-content p { color: var(--ink-soft); }
+  .timeline-item--current .timeline-content h3 { font-style: italic; }
+
+  /* ---------- Research grid ---------- */
+  .research-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+    margin-top: 2rem;
+  }
+  @media (max-width: 640px) {
+    .research-grid { grid-template-columns: 1fr; }
+  }
+  .research-card {
+    padding: 1.5rem;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--paper);
+    transition: border-color 0.25s ease, transform 0.25s ease;
+  }
+  .research-card:hover { border-color: var(--teal); transform: translateY(-3px); }
+  .tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold-deep);
+    border: 1px solid var(--gold);
+    border-radius: 2px;
+    padding: 0.15rem 0.5rem;
+    margin-bottom: 0.85rem;
+  }
+  .research-card h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
+  .research-card p { color: var(--ink-soft); font-size: 0.95rem; }
+  .research-card .read-link {
+    display: inline-block;
+    margin-top: 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  /* ---------- Impact list ---------- */
+  .impact-list { margin-top: 2rem; display: flex; flex-direction: column; gap: 1.75rem; }
+  .impact-item .impact-label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold-deep);
+    margin-bottom: 0.4rem;
+  }
+  .impact-item h3 { font-size: 1.2rem; margin-bottom: 0.4rem; }
+  .impact-item p { color: var(--ink-soft); max-width: 60ch; }
+
+  /* ---------- Note box (Beyond Finance) ---------- */
+  .note-box {
+    margin-top: 2rem;
+    border-left: 3px solid var(--brick);
+    background: var(--paper-alt);
+    border-radius: 0 4px 4px 0;
+    padding: 1.5rem 1.75rem;
+  }
+  .note-label {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--brick);
+    margin-bottom: 0.85rem;
+  }
+  .note-box p { max-width: 62ch; }
+
+  /* ---------- Contact (dark closing section) ---------- */
+  .contact-section {
+    background: var(--teal-deep);
+    color: var(--paper);
+    border-top: none;
+  }
+  .contact-section .section-number { color: var(--paper); opacity: 0.05; }
+  .contact-section .eyebrow { color: var(--gold); }
+  .contact-section h2 { color: var(--paper); }
+  .contact-section .lede { color: rgba(238,240,233,0.75); }
+
+  .contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    margin-top: 2rem;
+  }
+  .contact-links a {
+    font-family: var(--font-display);
+    font-size: clamp(1.2rem, 4.5vw, 1.75rem);
+    color: var(--paper);
+    border-bottom: 1px solid rgba(238,240,233,0.3);
+    padding-bottom: 0.3rem;
+    display: inline-block;
+    width: fit-content;
+  }
+  .contact-links a:hover, .contact-links a:focus-visible { color: var(--gold); border-bottom-color: var(--gold); }
+  .contact-meta {
+    margin-top: 2rem;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(238,240,233,0.55);
+  }
+
+  /* ---------- Footer ---------- */
+  footer {
+    background: var(--teal-deep);
+    color: rgba(238,240,233,0.55);
+    text-align: center;
+    padding: 1.75rem 1.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    border-top: 1px solid rgba(238,240,233,0.12);
+  }
+
+  /* ---------- Scroll reveal ---------- */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .sparkline path { animation: none; stroke-dashoffset: 0; }
+  }
+
+  /* ---------- Print ---------- */
+  @media print {
+    .nav, .sparkline, .section-number { display: none; }
+    .section { border-top: 1px solid #ccc; padding: 1.5rem 0; }
+    .contact-section, footer { background: none; color: var(--ink); }
+    .contact-links a, .contact-section h2, .contact-section .lede, .contact-section .eyebrow { color: var(--ink); }
+    body { background: #fff; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Section navigation">
+  <a href="#summary">Summary</a>
+  <a href="#track-record">Track Record</a>
+  <a href="#writing">Writing</a>
+  <a href="#impact">Impact</a>
+  <a href="#beyond">Beyond Finance</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- ========================= HERO ========================= -->
+<header class="hero container">
+  <span class="eyebrow">Personal Brief · 2026 Edition</span>
+  <h1>Fahmida Kader Nourin</h1>
+  <p class="tagline">Finance Analyst Building Economic Impact<span class="divider">|</span>Community Leader</p>
+  <p class="location">Chittagong, Bangladesh</p>
+
+  <svg class="sparkline" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,100 L60,88 L120,94 L180,68 L240,76 L300,48 L360,58 L420,28 L480,38 L540,12 L600,8" />
+  </svg>
+</header>
+
+<main>
+
+  <!-- ========================= 01 — EXECUTIVE SUMMARY ========================= -->
+  <section id="summary" class="section reveal">
+    <span class="section-number">01</span>
+    <div class="container section-inner">
+      <span class="eyebrow">01 — Executive Summary</span>
+      <h2>About</h2>
+      <p class="lede">
+        I'm a BBA in Finance graduate from Port City International University, Chittagong,
+        where I finished with a 4.00 out of 4.00 CGPA. Right now I'm looking for my first
+        full-time role in finance, while also applying to fully-funded postgraduate programmes
+        abroad and exploring a path into university teaching.
+      </p>
+      <p class="lede">
+        I write regularly about Bangladesh's economy and global finance — breaking down
+        topics like bank runs, foreign exchange reserves, and capital flows for a general
+        audience. Outside of finance, I run a nine-year-old handmade jewelry business and
+        lead community service initiatives across Chittagong.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========================= 02 — TRACK RECORD ========================= -->
+  <section id="track-record" class="section reveal">
+    <span class="section-number">02</span>
+    <div class="container section-inner">
+      <span class="eyebrow">02 — Track Record</span>
+      <h2>Track Record</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">2022 – 2026</div>
+          <div class="timeline-content">
+            <h3>BBA in Finance, Port City International University</h3>
+            <p>Graduated with a 4.00 / 4.00 CGPA, Chittagong, Bangladesh.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">2017 – Present</div>
+          <div class="timeline-content">
+            <h3>Founder, Handmade Jewelry Business</h3>
+            <p>Nine years of designing and hand-making jewelry, drawing on South Asian aesthetics and traditional craft techniques.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-year">2026 – Present</div>
+          <div class="timeline-content">
+            <h3>Community Service Director, Rotaract Club of Chittagong Rose Garden</h3>
+            <p>Leading volunteer programmes and service initiatives across the club.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item timeline-item--current">
+          <div class="timeline-year">In Progress</div>
+          <div class="timeline-content">
+            <h3>Postgraduate Applications</h3>
+            <p>Applying to fully-funded master's programmes in International Development, Public Policy and Social Innovation through Chevening, Australia Awards, Erasmus Mundus, DAAD and MEXT.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= 03 — RESEARCH & WRITING ========================= -->
+  <section id="writing" class="section reveal">
+    <span class="section-number">03</span>
+    <div class="container section-inner">
+      <span class="eyebrow">03 — Research & Writing</span>
+      <h2>Selected Writing</h2>
+      <p class="lede">A few pieces from my ongoing series on Bangladesh's economy and global finance.</p>
+
+      <div class="research-grid">
+        <article class="research-card">
+          <span class="tag">Macroeconomics</span>
+          <h3>Bangladesh's Foreign Exchange Reserve Crisis, Explained</h3>
+          <p>What drove the drawdown in reserves, and what it means for the taka and everyday prices.</p>
+          <a class="read-link" data-href="links.forex" href="#" target="_blank" rel="noopener">Read on LinkedIn →</a>
+        </article>
+
+        <article class="research-card">
+          <span class="tag">Banking</span>
+          <h3>Anatomy of a Bank Run: The Islami Bank Bangladesh Crisis</h3>
+          <p>How a crisis of confidence spreads through a banking system — and what it reveals about depositor trust.</p>
+          <a class="read-link" data-href="links.bankRun" href="#" target="_blank" rel="noopener">Read on LinkedIn →</a>
+        </article>
+
+        <article class="research-card">
+          <span class="tag">Market History</span>
+          <h3>Tulip Mania and the Psychology of Bubbles</h3>
+          <p>What a 17th-century flower bubble can teach us about modern markets and crowd behaviour.</p>
+          <a class="read-link" data-href="links.tulip" href="#" target="_blank" rel="noopener">Read on LinkedIn →</a>
+        </article>
+
+        <article class="research-card">
+          <span class="tag">Capital Flows</span>
+          <h3>FDI vs FPI: What Kind of Investment Does Bangladesh Need?</h3>
+          <p>Comparing foreign direct and portfolio investment, and what each means for long-term growth.</p>
+          <a class="read-link" data-href="links.fdi" href="#" target="_blank" rel="noopener">Read on LinkedIn →</a>
+        </article>
+
+        <article class="research-card">
+          <span class="tag">Financial Literacy</span>
+          <h3>Stock Market Terms, A to Z (English &amp; বাংলা)</h3>
+          <p>A bilingual glossary series breaking down stock market vocabulary for first-time learners.</p>
+          <a class="read-link" data-href="links.stockTerms" href="#" target="_blank" rel="noopener">Read on LinkedIn →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= 04 — COMMUNITY IMPACT ========================= -->
+  <section id="impact" class="section reveal">
+    <span class="section-number">04</span>
+    <div class="container section-inner">
+      <span class="eyebrow">04 — Community Impact</span>
+      <h2>Community Impact</h2>
+
+      <div class="impact-list">
+        <div class="impact-item">
+          <div class="impact-label">Rotaract Club of Chittagong Rose Garden</div>
+          <h3>Community Service Director</h3>
+          <p>Planning and leading volunteer-driven service projects across the club's community programmes.</p>
+        </div>
+
+        <div class="impact-item">
+          <div class="impact-label">BD-Clean Chittagong</div>
+          <h3>Cleanup Drives</h3>
+          <p>Taking part in city-wide cleanup initiatives aimed at keeping Chittagong's public spaces clean and livable.</p>
+        </div>
+
+        <div class="impact-item">
+          <div class="impact-label">Environmental Initiative</div>
+          <h3>"A Tree Instead of Flowers"</h3>
+          <p>Started a tradition of planting trees instead of giving cut flowers at club celebrations — a small swap with a lasting impact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= 05 — BEYOND FINANCE ========================= -->
+  <section id="beyond" class="section reveal">
+    <span class="section-number">05</span>
+    <div class="container section-inner">
+      <span class="eyebrow">05 — Beyond Finance</span>
+      <h2>Beyond Finance</h2>
+
+      <div class="note-box">
+        <div class="note-label">Note</div>
+        <p>
+          What started as a teenage hobby nine years ago has grown into
+          <span data-text="jewelryBusiness">a small handmade jewelry business</span>.
+          Every piece is designed and made by hand, often drawing on South Asian
+          motifs and traditional craft techniques — a creative counterweight to
+          spreadsheets and research notes.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= 06 — GET IN TOUCH ========================= -->
+  <section id="contact" class="section contact-section reveal">
+    <span class="section-number">06</span>
+    <div class="container section-inner">
+      <span class="eyebrow">06 — Get In Touch</span>
+      <h2>Get In Touch</h2>
+      <p class="lede">
+        Open to finance roles, postgraduate opportunities, and conversations about
+        Bangladesh's economy — feel free to reach out.
+      </p>
+
+      <div class="contact-links">
+        <a href="mailto:fahmidakader015@gmail.com">fahmidakader015@gmail.com</a>
+        <a data-href="linkedin" href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+
+      <p class="contact-meta">Chittagong, Bangladesh</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Fahmida Kader Nourin — Last updated June 2026 · ধন্যবাদ, thanks for stopping by
+</footer>
+
+<script>
+  /* ============================================================
+     EDIT YOUR DETAILS HERE
+     ------------------------------------------------------------
+     Replace the placeholder values below with your real links.
+     Once filled in, they'll automatically appear in the right
+     spots on the page (LinkedIn link, jewelry business name,
+     and the "Read on LinkedIn" links in the Writing section).
+  ============================================================ */
+  const CONFIG = {
+    linkedin: "https://www.linkedin.com/in/your-profile",   // <- replace with your LinkedIn URL
+    jewelryBusiness: "a small handmade jewelry business",   // <- replace with your business name
+    links: {
+      forex: "#",      // <- link to your "Forex Reserve Crisis" post
+      bankRun: "#",     // <- link to your "Islami Bank" post
+      tulip: "#",       // <- link to your "Tulip Mania" post
+      fdi: "#",         // <- link to your "FDI vs FPI" post
+      stockTerms: "#"   // <- link to your "Stock Market Terms A-Z" series
+    }
+  };
+
+  document.addEventListener('DOMContentLoaded', () => {
+    // Apply CONFIG values to matching elements
+    document.querySelectorAll('[data-href]').forEach(el => {
+      const key = el.getAttribute('data-href');
+      const val = key.split('.').reduce((o, k) => (o ? o[k] : undefined), CONFIG);
+      if (val) el.setAttribute('href', val);
+    });
+    document.querySelectorAll('[data-text]').forEach(el => {
+      const key = el.getAttribute('data-text');
+      const val = key.split('.').reduce((o, k) => (o ? o[k] : undefined), CONFIG);
+      if (val) el.textContent = val;
+    });
+
+    // Scroll reveal for sections
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  });
+</script>
+
+</body>
+</html>
